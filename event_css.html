@@ -133,6 +133,7 @@
             border-collapse: collapse;
             overflow: hidden;
             border-radius: 12px;
+            color:#2155a3;
         }
 
         th,
@@ -140,15 +141,17 @@
             border: 1px solid var(--border);
             padding: 12px 14px;
             text-align: left;
+            background-color: #8ab3f0;
         }
 
         th {
-            background: #eff6ff;
+            background: #4c90f0 ;
             color: #1e3a8a;
         }
 
         tr:nth-child(even) td {
-            background: #f9fbff;
+            background: #aec7ec ;
+            color: #1e3a8a;
         }
 
         @media (max-width: 600px) {
@@ -187,6 +190,21 @@
 
         <label for="phone">Phone Number:</label><br>
         <input type="tel" id="phone" name="phone" required><br><br>
+
+        <label for="gender">Gender:</label><br>
+        <input type="radio" id="male" name="gender" value="Male" required>
+        <label for="male">Male</label><br>
+        <input type="radio" id="female" name="gender" value="Female" required>
+        <label for="female">Female</label><br><br>
+
+        <label for="department">Department:</label><br>
+        <input type="text" id="department" name="department" required><br><br> 
+
+        <label for="starttime">Start Time :</label><br>
+        <input type="time" id="starttime" name="starttime" required><br><br>
+
+        <label for="endtime">End Time :</label><br>
+        <input type="time" id="endtime" name="endtime" required><br><br>
 
         <label for="eventdate">Event Date:</label><br>
         <input type="date" id="eventdate" name="eventdate" required><br><br>
@@ -254,6 +272,62 @@
         </table>
 
     </fieldset>
+    <br><br>
+
+      <legend>Conference Room Available</legend> <br>
+        <table border="1" cellpadding="8" cellspacing="0">
+             <thead>
+        <tr align="center" bgcolor="#f2f2f2">
+            <th>Day</th>
+            <th>Building Number</th>
+            <th>Start Time</th>
+            <th>End Time</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr align="center">
+            <td>Monday</td>
+            <td>AB4</td>
+            <td>09:00 AM</td>
+            <td>11:00 AM</td>
+        </tr>
+        <tr align="center">
+            <td>Tuesday</td>
+            <td>ANEX</td>
+            <td>10:30 AM</td>
+            <td>12:30 PM</td>
+        </tr>
+        <tr align="center">
+            <td>Wednesday</td>
+            <td>AB3</td>
+            <td>01:00 PM</td>
+            <td>03:00 PM</td>
+        </tr>
+        <tr align="center">
+            <td>Thursday</td>
+            <td>YKGS3</td>
+            <td>08:30 AM</td>
+            <td>10:30 AM</td>
+        </tr>
+        <tr align="center">
+            <td>Friday</td>
+            <td>AB4</td>
+            <td>02:00 PM</td>
+            <td>04:00 PM</td>
+        </tr>
+        <tr align="center">
+            <td>Saturday</td>
+            <td>AB4</td>
+            <td>11:00 AM</td>
+            <td>01:00 PM</td>
+        </tr>
+        <tr align="center" bgcolor="#ffe6e6">
+            <td>Sunday</td>
+            <td colspan="3"><b>No Room Available</b></td>
+        </tr>
+</table>
+    
 
 </body>
 </html>
+
