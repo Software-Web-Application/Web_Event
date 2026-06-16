@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Event Registration</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        :root {
+            --bg: #f4f7fb;
+            --card: #ffffff;
+            --text: #1f2937;
+            --muted: #6b7280;
+            --accent: #2563eb;
+            --accent-dark: #1d4ed8;
+            --border: #dbe3ee;
+            --shadow: 0 18px 40px rgba(15, 23, 42, 0.08);
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            color: var(--text);
+            background: linear-gradient(180deg, #eaf2ff 0%, var(--bg) 100%);
+            min-height: 100vh;
+            padding: 40px 16px;
+        }
+
+        h1 {
+            text-align: center;
+            margin: 0 0 24px;
+            font-size: clamp(1.8rem, 3vw, 2.6rem);
+            letter-spacing: 0.2px;
+        }
+
+        form,
+        fieldset {
+            max-width: 760px;
+            margin: 0 auto 24px;
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            box-shadow: var(--shadow);
+            padding: 24px;
+        }
+
+        fieldset {
+            padding-top: 18px;
+        }
+
+        legend {
+            padding: 0 10px;
+            font-weight: 700;
+            color: var(--accent-dark);
+        }
+
+        label {
+            font-weight: 600;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="tel"],
+        input[type="date"] {
+            width: 100%;
+            margin-top: 8px;
+            margin-bottom: 18px;
+            padding: 12px 14px;
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            font-size: 1rem;
+            outline: none;
+            background-color: #b7c4e4;
+            transition: border-color 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        input[type="text"]:focus,
+        input[type="email"]:focus,
+        input[type="tel"]:focus,
+        input[type="date"]:focus {
+            border-color: var(--accent);
+            box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.12);
+        }
+
+        input[type="checkbox"] {
+            margin-right: 8px;
+            accent-color: var(--accent);
+        }
+
+        form > label {
+            display: inline-block;
+            margin-bottom: 2px;
+            color: #062665;
+        }
+
+        input[type="submit"],
+        input[type="reset"] {
+            border: none;
+            border-radius: 999px;
+            padding: 12px 20px;
+            font-size: 1rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: transform 0.15s ease, box-shadow 0.15s ease, background-color 0.15s ease;
+        }
+
+        input[type="submit"] {
+            background: var(--accent);
+            color: white;
+            box-shadow: 0 10px 20px rgba(37, 99, 235, 0.2);
+        }
+
+        input[type="submit"]:hover {
+            background: var(--accent-dark);
+            transform: translateY(-1px);
+        }
+
+        input[type="reset"] {
+            background: #afc0e1;
+            color: #111827;
+            margin-left: 10px;
+        }
+
+        input[type="reset"]:hover {
+            background: #d1d5db;
+            transform: translateY(-1px);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            overflow: hidden;
+            border-radius: 12px;
+        }
+
+        th,
+        td {
+            border: 1px solid var(--border);
+            padding: 12px 14px;
+            text-align: left;
+        }
+
+        th {
+            background: #eff6ff;
+            color: #1e3a8a;
+        }
+
+        tr:nth-child(even) td {
+            background: #f9fbff;
+        }
+
+        @media (max-width: 600px) {
+            body {
+                padding: 20px 12px;
+            }
+
+            form,
+            fieldset {
+                padding: 18px;
+                border-radius: 14px;
+            }
+
+            input[type="submit"],
+            input[type="reset"] {
+                width: 100%;
+                margin: 8px 0 0;
+            }
+
+            input[type="reset"] {
+                margin-left: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Student Event Registration</h1>
+
+    <form>
+        <label for="fullname">Full Name:</label><br>
+        <input type="text" id="fullname" name="fullname" required><br><br>
+
+        <label for="email">Email Address:</label><br>
+        <input type="email" id="email" name="email" required><br><br>
+
+        <label for="phone">Phone Number:</label><br>
+        <input type="tel" id="phone" name="phone" required><br><br>
+
+        <label for="eventdate">Event Date:</label><br>
+        <input type="date" id="eventdate" name="eventdate" required><br><br>
+
+        <label>Event Categories:</label><br>
+        <input type="checkbox" id="technical" name="category" value="Technical">
+        <label for="technical">Technical</label><br>
+
+        <input type="checkbox" id="cultural" name="category" value="Cultural">
+        <label for="cultural">Cultural</label><br>
+
+        <input type="checkbox" id="sports" name="category" value="Sports">
+        <label for="sports">Sports</label><br>
+
+        <input type="checkbox" id="workshop" name="category" value="Workshop">
+        <label for="workshop">Workshop</label><br>
+
+        <input type="checkbox" id="seminar" name="category" value="Seminar">
+        <label for="seminar">Seminar</label><br><br>
+
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+    </form>
+
+    <br>
+
+    <fieldset>
+        <legend>Event Schedule</legend>
+
+        <table border="1" cellpadding="8" cellspacing="0">
+            <tr>
+                <th>Day</th>
+                <th>Event Start Time</th>
+                <th>Event End Time</th>
+            </tr>
+            <tr>
+                <td>Sunday</td>
+                <td>09:00 AM</td>
+                <td>11:00 AM</td>
+            </tr>
+            <tr>
+                <td>Monday</td>
+                <td>10:00 AM</td>
+                <td>12:00 PM</td>
+            </tr>
+            <tr>
+                <td>Tuesday</td>
+                <td>11:00 AM</td>
+                <td>01:00 PM</td>
+            </tr>
+            <tr>
+                <td>Wednesday</td>
+                <td>02:00 PM</td>
+                <td>04:00 PM</td>
+            </tr>
+            <tr>
+                <td>Thursday</td>
+                <td>03:00 PM</td>
+                <td>05:00 PM</td>
+            </tr>
+            <tr>
+                <td>Friday</td>
+                <td colspan="2">No events on this day</td>
+            </tr>
+        </table>
+
+    </fieldset>
+
+</body>
+</html>
